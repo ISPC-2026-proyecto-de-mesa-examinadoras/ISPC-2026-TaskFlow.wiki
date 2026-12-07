@@ -1,10 +1,6 @@
 # 📖 Documento del proyecto
 
-
-
-## 📝 Documento técnico sprint 2
-
-
+https://docs.google.com/document/d/1xzw7jJx9Ke5TwAOKcAO7mEQnxYnTAm9N/edit?usp=sharing&ouid=102027602678270454791&rtpof=true&sd=true
 
 ## 🗂️ Diagrama Entidad-Relación
 
@@ -27,7 +23,7 @@ https://drive.google.com/file/d/157_4vxrqitt0uy_usTcSV2CASHokrLpy/view?usp=shari
 
 
 ## 📝 Documentación ABP 
-
+https://docs.google.com/document/d/1sPKcE3WAbXIk37WUhByXxffjRxBtsw9n/edit?usp=sharing&ouid=102027602678270454791&rtpof=true&sd=true
 
 
 ## 📝 Poster
