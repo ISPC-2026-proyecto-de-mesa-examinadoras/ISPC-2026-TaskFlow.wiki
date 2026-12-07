@@ -22,7 +22,7 @@ https://lucid.app/lucidchart/07dad686-ad27-4ad6-9851-2888e797691c/edit?page=0_0&
 
 https://drive.google.com/file/d/14D96R8iBqFLHVmT5p91H1goOxrNTBDPg/view?usp=sharing
 
-## 🎥 Evidencia de Funcionamiento del Sistema ServiMatch
+## 🎥 Evidencia de Funcionamiento del Sistema
 
 
 
